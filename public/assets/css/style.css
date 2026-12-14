@@ -1,0 +1,62 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 1rem;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+a {
+    color: grey;
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 16px;
+}
+
+.lista-cortos {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin: auto;
+    padding: 0;
+    gap: 24px;
+}
+
+.lista-cortos li {
+    list-style: none;
+}
+
+.corto-articulo {
+    display: block;
+    justify-content: space-between;
+    padding: 8px;
+    width: 300px;
+    height: auto;
+}
+
+.boton-detalles {
+    max-width: fit-content;
+    padding: 12px;
+    background-color: dodgerblue;
+    border-radius: 8px;
+    color: white;
+    border: none;
+}
+
+button, input, select, textarea {
+    font-family: inherit;
+}
